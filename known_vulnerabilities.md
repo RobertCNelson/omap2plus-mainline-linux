@@ -1,8 +1,8 @@
 # Known Vulnerabilities
 
-- grype database built: 2026-11-30 06:29:54 +0000 UTC
+- grype database built: 2026-12-06 06:20:04 +0000 UTC
 
-## Linux 7.4-rc5
+## Linux 7.4-rc6
 
 | Vulnerability | Severity | Version | Fixed In | Description |
 |---------------|----------|---------|----------|-------------|
@@ -26,7 +26,6 @@
 | [CVE-2020-8834](https://security-tracker.debian.org/tracker/CVE-2020-8834) | Medium | 7.4 |  | KVM in the Linux kernel on Power8 processors has a conflicting use of HSTATE_HOST_R1 to store r1 state in kvmppc_hv_entry plus in kvmppc_{save,restore}_tm, leading to a stack corruption. Because of th |
 | [CVE-2020-10742](https://security-tracker.debian.org/tracker/CVE-2020-10742) | Medium | 7.4 |  | A flaw was found in the Linux kernel. An index buffer overflow during Direct IO write leading to the NFS client to crash. In some cases, a reach out of the index after one memory allocation by kmalloc |
 | [CVE-2020-16119](https://security-tracker.debian.org/tracker/CVE-2020-16119) | High | 7.4 |  | Use-after-free vulnerability in the Linux kernel exploitable by a local attacker due to reuse of a DCCP socket with an attached dccps_hc_tx_ccid object as a listener after being released. Fixed in Ubu |
-| [CVE-2020-27815](https://security-tracker.debian.org/tracker/CVE-2020-27815) | High | 7.4 | 4.9.249, 4.14.213, 4.19.164, 5.4.86, 5.10.4 | A flaw was found in the JFS filesystem code in the Linux Kernel which allows a local attacker with the ability to set extended attributes to panic the system, causing memory corruption or escalating p |
 | [CVE-2021-3564](https://security-tracker.debian.org/tracker/CVE-2021-3564) | Medium | 7.4 |  | A flaw double-free memory corruption in the Linux kernel HCI device initialization subsystem was found in the way user attach malicious HCI TTY Bluetooth device. A local user could use this flaw to cr |
 | [CVE-2021-3714](https://security-tracker.debian.org/tracker/CVE-2021-3714) | Medium | 7.4 |  | A flaw was found in the Linux kernels memory deduplication mechanism. Previous work has shown that memory deduplication can be attacked via a local exploitation mechanism. The same technique can be us |
 | [CVE-2021-3759](https://security-tracker.debian.org/tracker/CVE-2021-3759) | Medium | 7.4 |  | A memory overflow vulnerability was found in the Linux kernel’s ipc functionality of the memcg subsystem, in the way a user calls the semget function multiple times, creating semaphores. This flaw a |
